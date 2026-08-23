@@ -3,43 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sundhara Rameshwar S — Full-Stack Developer</title>
+<title>Sundhar — Full-Stack Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  .proj-links {
-  display: flex;
-  gap: 10px;
-  margin-top: 16px;
-  padding-top: 12px;
-  border-top: 1px dashed var(--line);
-}
-
-.proj-link {
-  font-family: var(--mono);
-  font-size: 12px;
-  padding: 6px 12px;
-  border-radius: 3px;
-  border: 1px solid var(--line);
-  color: var(--text-dim);
-  transition: all 0.15s ease;
-}
-
-.proj-link.demo-link {
-  border-color: var(--amber);
-  color: var(--amber);
-}
-
-.proj-link.demo-link:hover {
-  background: var(--amber);
-  color: var(--bg-inset);
-}
-
-.proj-link.repo-link:hover {
-  border-color: var(--teal);
-  color: var(--teal);
-}
   :root{
     --bg: #12141f;
     --bg-raised: #181b29;
@@ -279,6 +247,17 @@
   .commit-body p{ color:var(--text-dim); font-size:14.5px; max-width:540px; }
   .commit-hash{ font-family:var(--mono); font-size:11.5px; color:var(--text-faint); margin-left:auto; padding-top:2px; white-space:nowrap; }
 
+  /* ---------- Credentials ---------- */
+  .cred-grid{ display:grid; grid-template-columns:1fr 1fr; gap:44px; }
+  @media (max-width:760px){ .cred-grid{ grid-template-columns:1fr; } }
+  .cred-col .subhead{ font-family:var(--mono); font-size:12px; color:var(--text-faint); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:14px; }
+  .cred-item{ display:flex; gap:12px; padding:12px 0; border-bottom:1px solid var(--line); align-items:flex-start; }
+  .cred-item:last-child{ border-bottom:none; }
+  .cred-item .mark{ color:var(--amber); font-family:var(--mono); font-size:14px; padding-top:1px; }
+  .cred-item .body b{ display:block; font-size:14.5px; color:var(--text); font-weight:600; }
+  .cred-item .body span{ font-size:12.5px; color:var(--text-faint); }
+  .softskills{ display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+
   /* ---------- Contact ---------- */
   #contact{ border-bottom:none; padding-bottom:120px; }
   .terminal{
@@ -308,11 +287,12 @@
 <body>
 
 <nav class="tabbar" id="tabbar">
-  <div class="tab" data-target="hero"><span class="dot">●</span>Home</div>
-  <div class="tab" data-target="about">About</div>
-  <div class="tab" data-target="projects">Projects</div>
-  <div class="tab" data-target="experience">Experience</div>
-  <div class="tab" data-target="contact">Contact</div>
+  <div class="tab" data-target="hero"><span class="dot">●</span>home</div>
+  <div class="tab" data-target="about">about</div>
+  <div class="tab" data-target="projects">projects/</div>
+  <div class="tab" data-target="experience">experience</div>
+  <div class="tab" data-target="credentials">credentials</div>
+  <div class="tab" data-target="contact">contact</div>
   <span class="tab-pill" id="tabPill"></span>
 </nav>
 <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
@@ -329,9 +309,9 @@
 
   <div class="stats">
     <div class="stat"><b>250+</b><span>LeetCode problems, Java</span></div>
-    <div class="stat"><b>8.24</b><span>CGPA, CSE '27</span></div>
+    <div class="stat"><b>8.23</b><span>CGPA, CSE '27</span></div>
     <div class="stat"><b>2</b><span>internships completed</span></div>
-    <div class="stat"><b>7+</b><span>solutions shipped</span></div>
+    <div class="stat"><b>3</b><span>full-stack platforms shipped</span></div>
   </div>
 </section>
 
@@ -340,7 +320,7 @@
   <h2 class="reveal">A builder who reads the whole stack</h2>
   <div class="about-grid">
     <div class="about-bio reveal">
-      <p>I'm a third-year <strong>Computer Science Engineering</strong> student at VSB Engineering College (Anna University), graduating in 2027, holding an <strong>8.24 CGPA</strong>.</p>
+      <p>I'm a third-year <strong>Computer Science Engineering</strong> student at VSB Engineering College (Anna University), graduating in 2027, holding an <strong>8.23 CGPA</strong>.</p>
       <p>My primary language is <strong>Java</strong>, but most of what I ship day-to-day runs on a <strong>Next.js / TypeScript / MongoDB</strong> stack — I like owning a project end to end, from schema to UI. I've picked up two internships along the way, both of which ended in a shipped tool rather than a slide deck.</p>
       <p>Outside of project work, I keep my fundamentals sharp: <strong>250+ LeetCode problems solved in Java</strong>, mostly array, string, and frequency-based problems.</p>
     </div>
@@ -349,7 +329,7 @@
         <div class="cat">Languages</div>
         <div class="chips">
           <div class="chip">Java</div>
-          <div class="chip">C#</div>
+          <div class="chip">TypeScript</div>
           <div class="chip">JavaScript</div>
         </div>
       </div>
@@ -359,7 +339,7 @@
           <div class="chip">Next.js</div>
           <div class="chip">React</div>
           <div class="chip">Node.js / Express</div>
-          <div class="chip">JavaFX</div>
+          <div class="chip">Desktop GUI Development</div>
         </div>
       </div>
       <div class="skill-row">
@@ -368,6 +348,7 @@
           <div class="chip">MongoDB</div>
           <div class="chip">Docker</div>
           <div class="chip">NextAuth</div>
+          <div class="chip">Cloudinary</div>
         </div>
       </div>
       <div class="skill-row">
@@ -387,26 +368,29 @@
   <div class="proj-grid reveal-stagger">
 
     <div class="proj-card">
-  <div class="proj-head"><span class="fname">civicfix.config.ts</span></div>
-  <div class="proj-body">
-    <h3>CivicFix</h3>
-    <p>A civic issue reporting platform — residents log local problems (potholes, broken lights, sanitation) with photo evidence, and track resolution status.</p>
-    <div class="proj-import"><span class="kw">import</span> { NextJS14, TypeScript, TailwindCSS, MongoDB, NextAuth, Cloudinary } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
-    
-    <!-- Add project demo & source links here -->
-    <div class="proj-links">
-      <a href="https://civic-fix-pi.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-link demo-link">Live Demo ↗</a>
-      <a href="https://github.com/Sundhar004/CivicFix" target="_blank" rel="noopener noreferrer" class="proj-link repo-link">GitHub ↗</a>
+      <div class="proj-head"><span class="fname">civicfix.config.ts</span> <span style="margin-left:auto;font-size:11px;color:var(--amber);">flagship</span></div>
+      <div class="proj-body">
+        <h3>CivicFix</h3>
+        <p>Full-stack civic complaint management platform. Citizens submit geo-tagged issues with photo evidence via RESTful APIs; government authorities verify, assign, and track resolution through a role-based admin dashboard.</p>
+        <div class="proj-import"><span class="kw">import</span> { NextJS14, TypeScript, TailwindCSS, MongoDB, NextAuth, Cloudinary } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
+      </div>
     </div>
-  </div>
-</div>
 
     <div class="proj-card">
-      <div class="proj-head"><span class="fname">job-aggregator.config.ts</span></div>
+      <div class="proj-head"><span class="fname">job-aggregator.config.ts</span> <span style="margin-left:auto;font-size:11px;color:var(--amber);">flagship</span></div>
       <div class="proj-body">
-        <h3>Job Posting Aggregator</h3>
-        <p>Scrapes and aggregates job postings, then uses the Gemini API for LLM-based extraction alongside deterministic logic to score skill-matches. Built for a class assignment that required a working AI agent.</p>
-        <div class="proj-import"><span class="kw">import</span> { NextJS14, TypeScript, MongoDBAtlas, GeminiAPI, Docker } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
+        <h3>Job Posting Aggregator & Auto-Apply Tracker</h3>
+        <p>AI-powered job dashboard — Gemini API extracts structured metadata (role, skills, deadlines, salary) from posting URLs, a skill-match engine scores compatibility against a user profile, and applications are tracked on an interactive Kanban board. JWT-authenticated, Dockerized, deployed live on Vercel.</p>
+        <div class="proj-import"><span class="kw">import</span> { NextJS14, TypeScript, TailwindCSS, MongoDBAtlas, NextAuth, GeminiAPI, Docker } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-head"><span class="fname">retail-billing.config.java</span></div>
+      <div class="proj-body">
+        <h3>Retail Inventory & Billing System</h3>
+        <p>GST-aware billing platform with PDF invoice generation, built fresh in a single day for a hackathon. JWT-secured Spring Boot backend behind a React/Vite frontend; pivoted from local MySQL to MongoDB Atlas mid-build after setup issues.</p>
+        <div class="proj-import"><span class="kw">import</span> { React18, Vite, TailwindCSS, SpringBoot3, JWT, MongoDBAtlas, OpenPDF } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
       </div>
     </div>
 
@@ -414,8 +398,8 @@
       <div class="proj-head"><span class="fname">InventoryManagementSystem.java</span></div>
       <div class="proj-body">
         <h3>Inventory Management System</h3>
-        <p>Desktop application for tracking stock levels and inventory movement, built during my Infosys Springboard internship.</p>
-        <div class="proj-import"><span class="kw">import</span> { Java, JavaFX } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
+        <p>Desktop application for tracking stock levels and inventory movement across 3 MVC-structured modules, built during my Infosys Springboard internship. Unit tested with JUnit and Mockito.</p>
+        <div class="proj-import"><span class="kw">import</span> { Java, DesktopGUI, MySQL, Maven, JUnit } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
       </div>
     </div>
 
@@ -423,23 +407,23 @@
       <div class="proj-head"><span class="fname">URLShortener.java</span></div>
       <div class="proj-body">
         <h3>URL Shortener</h3>
-        <p>A link-shortening service built in Java during my internship at Codec Technologies — takes long URLs and generates short, trackable redirects.</p>
-        <div class="proj-import"><span class="kw">import</span> { Java } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
+        <p>A link-shortening service built in Java during my internship at Codec Technologies — takes long URLs and generates short, trackable redirects, backed by JDBC and a Git-based team workflow.</p>
+        <div class="proj-import"><span class="kw">import</span> { Java, Maven, JDBC, MySQL } <span class="kw">from</span> <span class="str">'stack'</span>;</div>
       </div>
     </div>
 
   </div>
 
-  <div class="lab-note reveal">/* Lab — smaller one-day builds */</div>
+  <div class="lab-note reveal">/* lab — smaller one-day builds */</div>
   <div class="lab-list reveal-stagger">
-    <div class="lab-item"><span class="tag">Node · Express</span> Retail Inventory & Billing Management System — built fresh in a single day, no reused code.</div>
+    <div class="lab-item"><span class="tag">Next.js</span> Public Grievance Redressal Portal — a government-domain build adapted from the CivicFix codebase.</div>
     <div class="lab-item"><span class="tag">JS · HTML</span> Level-Based Learning Chatbot — an interactive front-end chatbot experiment.</div>
   </div>
 </section>
 
 <section id="experience" data-ln="04">
   <div class="comment reveal">EXPERIENCE</div>
-  <h2 class="reveal">Internships</h2>
+  <h2 class="reveal">git log --internships</h2>
 
   <div class="commit reveal">
     <div class="commit-rail"><div class="commit-dot"></div><div class="commit-line"></div></div>
@@ -462,7 +446,32 @@
   </div>
 </section>
 
-<section id="contact" data-ln="05">
+<section id="credentials" data-ln="05">
+  <div class="comment reveal">CREDENTIALS</div>
+  <h2 class="reveal">Certifications & achievements</h2>
+  <div class="cred-grid">
+    <div class="cred-col reveal">
+      <div class="subhead">Certifications</div>
+      <div class="cred-item"><span class="mark">▸</span><div class="body"><b>Salesforce Agentblazer Innovator</b><span>2026</span></div></div>
+      <div class="cred-item"><span class="mark">▸</span><div class="body"><b>Google Cloud Computing Foundations — NPTEL</b><span>2024</span></div></div>
+      <div class="cred-item"><span class="mark">▸</span><div class="body"><b>Big Data Computing — NPTEL</b><span>2025</span></div></div>
+    </div>
+    <div class="cred-col reveal">
+      <div class="subhead">Achievements</div>
+      <div class="cred-item"><span class="mark">▸</span><div class="body"><b>250+ LeetCode problems solved</b><span>Java, MySQL — 100 Days Badge 2026</span></div></div>
+      <div class="subhead" style="margin-top:22px;">Soft Skills</div>
+      <div class="softskills">
+        <div class="chip">Problem Solving</div>
+        <div class="chip">Team Collaboration</div>
+        <div class="chip">Communication</div>
+        <div class="chip">Adaptability</div>
+        <div class="chip">Time Management</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" data-ln="06">
   <div class="comment reveal">CONTACT</div>
   <h2 class="reveal">Let's build something</h2>
   <div class="terminal reveal">
@@ -471,6 +480,7 @@
       <div class="row"><span class="k">Phone</span> <a href="tel:+91 7845494423">+91 7845494423</a></div>
       <div class="row"><span class="k">GitHub</span><a href="https://github.com/Sundhar004" target="_blank">github.com/Sundhar004</a><button class="copy-btn" data-copy="https://github.com/Sundhar004">copy</button></div>
       <div class="row"><span class="k">LinkedIn</span> <a href="https://www.linkedin.com/in/sundhara-rameshwar">linkedin.com/in/sundhara-rameshwar</a></div>
+      <div class="row"><span class="k">LeetCode</span> <a href="https://leetcode.com/u/Sundhar_04" target="_blank">leetcode.com/u/Sundhar_04</a></div>
     </div>
   </div>
 </section>
